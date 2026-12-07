@@ -28,7 +28,7 @@ passlib[bcrypt]>=1.7.4
 bcrypt>=4.0.1,<4.1   # توافق passlib 1.7.4
 
 # Queue
-redis>=5.0.0
+redis>=8.2.0
 rq>=1.16.0,<2.0   # Connection API — 2.x غير متوافق
 
 # Translation
