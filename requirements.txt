@@ -33,7 +33,7 @@ rq>=1.16.0,<2.0   # Connection API — 2.x غير متوافق
 
 # Translation
 deep-translator>=1.11.4
-deepl>=1.18.0
+deepl>=2.0.0
 transformers>=4.40.0
 torch>=2.2.0
 sentencepiece>=0.2.0
